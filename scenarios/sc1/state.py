@@ -82,7 +82,7 @@ def simu_norm():
     ''' schedule operations at random intervals during daytime
     
     '''
-    for _ in range(10):
+    for _ in range(15):
         delay = random.randint(300, 3600)
         schedule.every(delay).seconds.do(sche_random_operations)
     
