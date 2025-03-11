@@ -1,9 +1,7 @@
 '''
  # @ Create Time: 2025-02-24 12:38:02
  # @ Modified time: 2025-02-24 12:38:12
- # @ Description: entrypoint to simulate:
-    web visit, remote ssh, scp manipulation, open software,
-    downlaod resp, automatic development
+ # @ Description: the full normal behaviour simulation
 
  '''
 
@@ -108,7 +106,7 @@ def sche_random_operations(operation):
             logger.info("Completed GPT chat operation.")
         
         elif operation == "login":
-            logins.login_playwright("admin", "password")
+            logins.login_playwright("admin", "password", logger=logger)
             logger.info("Login operation completed.")
 
     except Exception as e:
@@ -143,9 +141,9 @@ def simu_norm():
     
     '''
     for _ in range(15):
-        # delay = random.randint(300, 3600)
+        delay = random.randint(300, 3600)
         # for quick test
-        delay = random.randint(30, 360)
+        # delay = random.randint(30, 360)
         schedule.every(delay).seconds.do(sche_random_operation)  
     
     while True:
