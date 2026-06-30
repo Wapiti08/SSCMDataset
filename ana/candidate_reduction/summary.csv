@@ -1,0 +1,3 @@
+setting,candidate_events_benign,candidate_events_attack,candidate_windows_benign,candidate_windows_attack,retained_attack_scenarios,attack_scenarios
+first_step_only,1541,1622,74,71,7,"SC1,SC2,SC3,SC4,SC5,SC6,SC7"
+chain_context,1012,1236,21,36,7,"SC1,SC2,SC3,SC4,SC5,SC6,SC7"
