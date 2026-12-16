@@ -10,13 +10,14 @@ Multi-source runtime telemetry for studying software supply chain attacks.
 
 [![ACM CCS 2026](https://img.shields.io/badge/ACM_CCS-2026_Accepted-2563eb?style=flat-square)](https://dl.acm.org/doi/abs/10.1145/3830454.3846623)
 [![Paper DOI](https://img.shields.io/badge/DOI-10.1145%2F3830454.3846623-blue?style=flat-square)](https://doi.org/10.1145/3830454.3846623)
+[![Full dataset](https://img.shields.io/badge/Full_dataset-Zenodo-1682d4?style=flat-square)](https://zenodo.org/records/22133892)
 ![Python](https://img.shields.io/badge/Python-3.10-brightgreen.svg)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square)](LICENSE)
 [![Scenarios](https://img.shields.io/badge/Scenarios-7-8b5cf6?style=flat-square)](#scenarios)
 ![Platforms](https://img.shields.io/badge/Platforms-Windows_%7C_Linux_%7C_Docker-0d9488?style=flat-square)
 [![Use](https://img.shields.io/badge/Purpose-Education_%26_Research-f59e0b?style=flat-square)](#responsible-use)
 
-[Paper](https://dl.acm.org/doi/abs/10.1145/3830454.3846623) · [Workflow](#workflow) · [Scenarios](#scenarios) · [Getting started](#getting-started) · [Citation](#citation)
+[Paper](https://dl.acm.org/doi/abs/10.1145/3830454.3846623) · [Full dataset](#full-dataset) · [Workflow](#workflow) · [Scenarios](#scenarios) · [Getting started](#getting-started) · [Citation](#citation)
 
 </div>
 
@@ -30,6 +31,11 @@ Multi-source runtime telemetry for studying software supply chain attacks.
 [Read on ACM Digital Library](https://dl.acm.org/doi/abs/10.1145/3830454.3846623) · [Open-access paper and publication record](https://eprints.gla.ac.uk/390812/)
 
 The dataset is named **SynthChain** in the paper; this repository retains the name **SSCMDataset**.
+
+<a id="full-dataset"></a>
+## Full dataset
+
+Download the **[full dataset from Zenodo](https://zenodo.org/records/22133892)**. Use this record to access the complete dataset accompanying the project.
 
 ## Why this dataset?
 

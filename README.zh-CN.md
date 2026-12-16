@@ -10,13 +10,14 @@
 
 [![ACM CCS 2026](https://img.shields.io/badge/ACM_CCS-2026_Accepted-2563eb?style=flat-square)](https://dl.acm.org/doi/abs/10.1145/3830454.3846623)
 [![Paper DOI](https://img.shields.io/badge/DOI-10.1145%2F3830454.3846623-blue?style=flat-square)](https://doi.org/10.1145/3830454.3846623)
+[![Full dataset](https://img.shields.io/badge/Full_dataset-Zenodo-1682d4?style=flat-square)](https://zenodo.org/records/22133892)
 ![Python](https://img.shields.io/badge/Python-3.10-brightgreen.svg)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square)](LICENSE)
 [![Scenarios](https://img.shields.io/badge/Scenarios-7-8b5cf6?style=flat-square)](#scenarios)
 ![Platforms](https://img.shields.io/badge/Platforms-Windows_%7C_Linux_%7C_Docker-0d9488?style=flat-square)
 [![Use](https://img.shields.io/badge/Purpose-Education_%26_Research-f59e0b?style=flat-square)](#responsible-use)
 
-[论文](https://dl.acm.org/doi/abs/10.1145/3830454.3846623) · [工作流](#workflow) · [场景](#scenarios) · [入门](#getting-started) · [引用](#citation)
+[论文](https://dl.acm.org/doi/abs/10.1145/3830454.3846623) · [完整数据集](#full-dataset) · [工作流](#workflow) · [场景](#scenarios) · [入门](#getting-started) · [引用](#citation)
 
 </div>
 
@@ -28,6 +29,11 @@
 > Zhuoran Tan, Wenbo Guo, Jiewen Luo, Taylor Brierley, Jeremy Singer, and Christos Anagnostopoulos.
 
 [ACM 论文页面](https://dl.acm.org/doi/abs/10.1145/3830454.3846623) · [开放获取论文与发表记录](https://eprints.gla.ac.uk/390812/)
+
+<a id="full-dataset"></a>
+## 完整数据集
+
+通过 **[Zenodo 下载完整数据集](https://zenodo.org/records/22133892)**。该记录提供本项目配套完整数据集的获取入口。
 
 ## 项目亮点
 
