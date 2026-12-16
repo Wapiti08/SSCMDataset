@@ -80,7 +80,7 @@ Start with the collected artifacts for offline exploration. Scenario reproductio
 
 | Path | Contents|
 | --- | --- |
-| [`sanidata/`](sanidata/) | Sanitized scenario data|
+| [`sanidata/`](https://zenodo.org/records/22133892) | Sanitized scenario data — download the full dataset from Zenodo |
 | [`logs_examples/`](logs_examples/) | Example log records|
 | [`scenarios/`](scenarios/) | Scenario implementations and guides|
 | [`daily/`](daily/) | Normal user activity simulation|

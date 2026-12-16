@@ -80,7 +80,7 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| [`sanidata/`](sanidata/) | 按场景整理的脱敏数据 |
+| [`sanidata/`](https://zenodo.org/records/22133892) | 按场景整理的脱敏数据 — 前往 Zenodo 下载完整数据集 |
 | [`logs_examples/`](logs_examples/) | 日志样例 |
 | [`scenarios/`](scenarios/) | 场景实现与说明 |
 | [`daily/`](daily/) | 正常用户行为模拟 |
