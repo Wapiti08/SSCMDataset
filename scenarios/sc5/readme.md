@@ -1,5 +1,17 @@
 ## 3CX (SC5)
 
+**English** | [简体中文](README.zh-CN.md)
+
+### Obtaining the sample
+
+The SC5 sample can be obtained from the following Google Drive link:
+
+[Download SC5 sample](https://drive.google.com/file/d/1CxpL80gHHFEnMQb9hyK9Pz8T5HNaaBI4/view?usp=sharing)
+
+Open the link and use Google Drive's **Download** option. The archive password is `infected`, as used in the preparation steps below. This sample is intended only for education, research, and authorized testing in an isolated lab; see the project's [educational-use notice and disclaimer](../../README.md#responsible-use).
+
+### Preparation and analysis
+
 - Payload Preparation
 
     - Extract the file:
